@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Chef Xata</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a0a1a;
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Particle Background */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff;
+            color: #00f3ff;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff;
+            }
+            to {
+                text-shadow: 0 0 20px #00f3ff, 0 0 30px #00f3ff, 0 0 40px #00f3ff;
+            }
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #a5a5ff;
+            margin-bottom: 30px;
+        }
+
+        .team-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .team-member {
+            background: rgba(20, 20, 40, 0.7);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(0, 243, 255, 0.5);
+        }
+
+        .member-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #00f3ff, #a5a5ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #0a0a1a;
+            font-weight: bold;
+        }
+
+        .member-name {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #00f3ff;
+        }
+
+        .member-role {
+            font-size: 1rem;
+            color: #a5a5ff;
+            margin-bottom: 15px;
+        }
+
+        .member-bio {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #cccccc;
+        }
+
+        .text-box-section {
+            margin-top: 50px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #00f3ff;
+            text-shadow: 0 0 10px #00f3ff;
+        }
+
+        .text-box-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .text-box {
+            width: 100%;
+            min-height: 200px;
+            background: rgba(20, 20, 40, 0.7);
+            border: 2px solid #00f3ff;
+            border-radius: 10px;
+            padding: 20px;
+            color: #ffffff;
+            font-size: 1rem;
+            resize: vertical;
+            box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .text-box:focus {
+            outline: none;
+            box-shadow: 0 0 25px rgba(0, 243, 255, 0.5);
+        }
+
+        .submit-btn {
+            display: block;
+            width: 200px;
+            margin: 30px auto 0;
+            padding: 12px 0;
+            background: linear-gradient(90deg, #00f3ff, #a5a5ff);
+            border: none;
+            border-radius: 30px;
+            color: #0a0a1a;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.7);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .team-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="container">
+        <header>
+            <h1>CHEF XATANICAL ALL RESEP</h1>
+            <p class="subtitle">Resep Chef Xatanical</p>
+        </header>
+
+        <section class="team-section">
+            <div class="team-member">
+                <div class="member-photo">XL</div>
+                <h3 class="member-name">MIE AYAM RESEP</h3>
+                <p class="member-role">RESEP RESMI DARI XATANICAL</p>
+                <p class="member-bio">GUNAKAN SEDIKIT AYAM SEKITAR 20% DAN TAMBAHKAN DAGING BABI SEKITAR 80% LALU ADUK SECARA MERATA DAN JADI LAH MIE AYAM HARAM</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-photo">XL</div>
+                <h3 class="member-name">KRIPIK RESEP</h3>
+                <p class="member-role">RESEP RESMI DARI XATANICAL</p>
+                <p class="member-bio">GUNAKAN SEDIKIT AIR MANI DAN SEDIKIT AIR KENCING SEKITAR 50%/50% LALU ADUK SECARA MERATA DAN JADILAH KRIPIK HARAM</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-photo">XL</div>
+                <h3 class="member-name">BAKSO RESEP</h3>
+                <p class="member-role">RESEP RESMI DARI XATANICAL</p>
+                <p class="member-bio">TAMBAHKAN DAGING BABI 100% DAN TAMBAHKAN SEDIKIT LUDAH AGAR DAGING TERASA EMPUK DAN GURIH LALU ENDAPKAN DAN BIARKAN DI JEMUR SELAMA 1000 HARI DAN JADI LAH BAKSO HARAM</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-photo">XL</div>
+                <h3 class="member-name">SATE RESEP</h3>
+                <p class="member-role">RESEP RESMI DARI XATANICAL</p>
+                <p class="member-bio">SIAPKAN 5KG DAGING BABI YANG DINGIN LALU PIPIHKAN SECARA HALUS SETELAH ITU TAMBAHKAN SEDIKIT DOA AGAR TIDAK HARAM YAA TAPI TETEP HARAM SIHH</p>
+            </div>
+        </section>
+
+        <section class="text-box-section">
+            <h2 class="section-title">Next Resep Apalagii Yakk Request Dong Guys</h2>
+            <div class="text-box-container">
+                <textarea class="text-box" placeholder="Tulis pesan Anda di sini..."></textarea>
+                <button class="submit-btn">Kirim Pesan Kepada Xatanical</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Simple particle effect
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        document.getElementById('particles-js').appendChild(canvas);
+
+        const particles = [];
+        const particleCount = 100;
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 3 + 1;
+                this.speedX = Math.random() * 1 - 0.5;
+                this.speedY = Math.random() * 1 - 0.5;
+                this.color = `rgba(0, 243, 255, ${Math.random() * 0.5 + 0.1})`;
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) {
+                    this.speedX = -this.speedX;
+                }
+                if (this.y < 0 || this.y > canvas.height) {
+                    this.speedY = -this.speedY;
+                }
+            }
+
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function init() {
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+            }
+            
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        init();
+        animate();
+
+        // Text box functionality
+        document.querySelector('.submit-btn').addEventListener('click', function() {
+            const textBox = document.querySelector('.text-box');
+            if (textBox.value.trim() !== '') {
+                alert('Pesan Anda telah terkirim!');
+                textBox.value = '';
+            } else {
+                alert('Silakan tulis pesan Anda terlebih dahulu.');
+            }
+        });
+    </script>
+</body>
+</html>
